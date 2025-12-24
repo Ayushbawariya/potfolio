@@ -1,5 +1,4 @@
-# potfolio
-This is about me
+
 <h1 align="center">Hi 👋, I'm Ayush bawariya</h1>
 <h3 align="center">A passionate frontend developer and video editor from India</h3>
 
